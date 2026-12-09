@@ -75,7 +75,7 @@ else:
 
 print('Test error handling')
 print('The following error is normal')
-ERROR_HANDLING_WORKS = True
+error_handling_works = True
 try:
     my_translate.translate({
         'provider': PROVIDER,
@@ -86,14 +86,14 @@ try:
         'postprocessors': postprocessors
       }
     )
-    ERROR_HANDLING_WORKS = False
+    error_handling_works = False
 # pylint: disable=W0718
 except Exception as e:
     print('Error: ' + str(e))
     print('This is expected, as we are simulating an error')
     print('')
 
-if not ERROR_HANDLING_WORKS:
+if not error_handling_works:
     print('Error handling code failed')
     raise EnvironmentError('Error handling code failed')
 
