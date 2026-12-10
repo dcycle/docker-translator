@@ -88,6 +88,7 @@ def process(text, processors):
     return text
 
 # pylint: disable=R0911
+# pylint: disable=R0912
 def processor(pr):
     """Get the processor"""
     if not 'name' in pr:

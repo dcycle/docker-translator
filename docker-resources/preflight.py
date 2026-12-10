@@ -76,6 +76,7 @@ else:
 print('Test error handling')
 print('The following error is normal')
 error_handling_works = True
+# pylint: disable=W0718
 try:
     my_translate.translate({
         'provider': PROVIDER,
@@ -87,7 +88,6 @@ try:
       }
     )
     error_handling_works = False
-# pylint: disable=W0718
 except Exception as e:
     print('Error: ' + str(e))
     print('This is expected, as we are simulating an error')
